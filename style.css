@@ -1,0 +1,223 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+
+}
+body{
+    background-color: grey;
+}
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+.al{
+    height: 45px;
+    background-color: #fff6e4;
+    width: 95px;
+    color: orange;
+}
+.me{
+    width: 85px;
+    height: 45px;
+    color: white;
+    background-color: orange;
+}
+.banner {
+  margin-top: 20px;
+  background: linear-gradient(135deg, #ffa726, #fb8c00);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+  border-radius: 6px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  right: -50px;
+  top: 0;
+  width: 200px;
+  height: 100%;
+  background: rgba(255,255,255,0.1);
+  transform: skewX(-20deg);
+}
+
+.banner span {
+  font-size: 12px;
+  background: rgba(255,255,255,0.2);
+  padding: 4px 8px;
+  border-radius: 3px;
+}
+
+.banner h1 {
+  margin-top: 10px;
+  font-size: 24px;
+}
+
+.banner img {
+  width: 170px;
+  z-index: 2;
+}
+
+/* КАТЕГОРИИ */
+.categories {
+  margin-top: 20px;
+}
+
+.cat-btn {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.cat-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.cat {
+  flex: 1;
+  background: white;
+  padding: 15px 10px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.cat:hover {
+  transform: translateY(-5px);
+}
+
+.cat img {
+  width: 40px;
+  margin-bottom: 5px;
+}
+
+.cat p {
+  font-size: 12px;
+  color: #555;
+}
+
+/* ПРОДУКТЫ */
+.products {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search input {
+  width: 300px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.search button {
+  padding: 8px 15px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* 🔥 СЕТКА */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* 🔥 КАРТОЧКИ */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  justify-content: flex-end;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 241px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column-reverse;
+}
+
+.card h3 {
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.card p {
+  font-size: 12px;
+  color: #777;
+}
+
+.card button {
+  margin-top: 8px;
+  padding: 5px 10px;
+  background: orange;
+  border: none;
+  color: white;
+  font-size: 12px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* 📱 АДАПТИВ */
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cat-list {
+    flex-wrap: wrap;
+  }
+}
